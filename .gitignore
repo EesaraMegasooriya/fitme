@@ -1,0 +1,21 @@
+node_modules/
+.DS_Store
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Runtime data (private user images and database)
+backend/data/
+backend/uploads/
+
+# Builds
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# Local only: database backups (private user data), editor/agent settings, stray clone path
+archive/
+.claude/
+https:/
